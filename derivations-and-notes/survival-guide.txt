@@ -1,0 +1,181 @@
+survival guide
+ 
+Hello everyone,
+
+I would like to open a discussion on how to keep up-to-date with the content this course. 
+
+Briefly on my approach: First of all, I am really struggling to follow the lectures and notes, I'm trying to study from Simon Haykin - Neural Networks and Bishop - Pattern Recognition and Machine Learning but I don't have that amount of time to study hundreds and hundreds of pages, I am watching tutorial videos on YouTube and reading tutorial articles. 
+
+Anyway, I am stuck at the assignment 3 (H3.2-backpropagation), I tried to read the assignment 5 but I cannot understand most of it. Finally, a lot of math stuff was unknown to me (e.g. Hessian Matrix).
+
+I would like to know how you're managing to stay up-to-date, what's your background, any suggestions are welcome.
+
+Thank you,
+
+ 
+-------------------------
+Re: survival guide
+by Dmytro Gerasymchuk - Tuesday, 20 November 2018, 6:29 PM
+ 
+I know dem feels bro
+
+
+
+-------------------------
+Re: survival guide
+by Riccardo Grigoletto - Tuesday, 20 November 2018, 7:09 PM
+ 
+Thank you for your virtual hug. By the way, any suggestions?
+
+ 
+-------------------------
+Re: survival guide
+ 
+Same case but even behind, just trying to read, but it's not that easy...
+
+ 
+-------------------------
+Re: survival guide
+ 
+There is some scrolly-telling on backprop here, but I'm not sure if it helps: https://google-developers.appspot.com/machine-learning/crash-course/backprop-scroll/ (from this: https://google-developers.appspot.com/machine-learning/crash-course/)
+
+People keep recommending the Stanford CS231n materials (e.g. http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture4.pdf), homepage here: http://cs231n.github.io/
+
+But to be honest these materials haven't gotten my head around H3.2 either and I decided to just drop the effort.
+ 
+-------------------------
+Re: survival guide
+ 
+For getting intuition behind backprop I'd recommend https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
+
+ 
+-------------------------
+Re: survival guide
+ 
+Switch to Machine Learning I from Prof Müller xD
+
+ 
+-------------------------
+Re: survival guide
+ 
+for those who don't get it: this is a joke! hahah I died several times during ML1 but now MI is much easier 
+
+ 
+-------------------------
+Re: survival guide
+
+What helped me the most in solving H3.2 was that 3blue1brown playlist on nearal networks. The playlist consists of 4 Videos, basically covering the material of the first two - three lectures.
+
+I recommend watching them in order and then focusing on the fourth video, skipping back and fourth while reading "Lecture 1.3 --MLP". You'll find that the formula on slide 39/59 and the subsequent explanation is effectively the same as that video.
+
+
+
+If you are the same as me and have trouble reading the formulas because of all the greek letters and weird indexing, you might find it helpful to go to Wikipedia (https://en.wikipedia.org/wiki/Greek_alphabet#Letters) and make a handwritten cheatsheet of all the letters. 
+
+Knowing off the top of your head that e.g. this "δ" squiggly thing is called a lowercase delta and this "Γ" is an uppercase gamma makes thing way easier than one might think.
+
+Also there is no better resource than Khan Academy when it comes to looking up specific concepts or getting a quick refresher on something you're not quite sure about.
+
+https://www.youtube.com/user/khanacademy/playlists?sort=dd&shelf_id=6&view=50
+
+
+
+Another two other ressources I can only recommend are the 3blue1brown playlists "Essence of calculus":
+
+https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr
+
+and "Essence of linear algebra":
+
+https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab .
+
+Both are great ways to get some visual intuition on what all that math is really doing.
+
+ 
+-------------------------
+Re: survival guide
+ 
+I think the only way to survive is to not get stressed out about it. in the beginning try to understand things in general and don't go too deep losing yourself in complex formulas. sure, some things you really want to understand and you ask yourself why python doesn't eat your data and stuff and there will be night shifts but you learn so much in the end. you have to make huge effort in these courses and it's no reasonable amount of ETCS points for it. in general a proper math course and python course before the main module would be necessary, I mean you can fill whole master programs with machine learning topics.   if it's possible for you take your time for the course and maybe deregister from another course.
+
+from standard literature I prefer Duda et al. (not for neural networks but especially math and basics)
+
+also Siraj helped (https://www.youtube.com/channel/UCWN3xxRkmTPmbKwht9FuE5A) you probably all know him :D
+
+and I really liked the MIT courses especially about SVM's https://www.youtube.com/user/MIT
+
+as already recommended the Stanford group provides super good class notes: http://cs229.stanford.edu/syllabus.html
+
+
+
+good luck!
+
+ 
+-------------------------
+Re: survival guide
+ 
+One solution to your problems might be the usage of this thing called "internet" ;-)
+
+Guys and Girls - I know the course is though but i think we need to suffer a little bit……..
+
+Here are some webpages with useful material (lecture notes plus exercises and solutions) from various universities which i consider as very useful. MI-1 is focusing on supervised methods - this means  some material might be skipped. Nevertheless i hope it helps some of you to stay tuned:
+
+http://www.stat.cmu.edu/~larry/=sml/
+
+http://www.dbs.ifi.lmu.de/cms/studium_lehre/lehre_master/ml18/index.html
+
+https://ocw.mit.edu/courses/mathematics/18-657-mathematics-of-machine-learning-fall-2015/
+
+https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-867-machine-learning-fall-2006/index.htm
+
+ 
+-------------------------
+Re: survival guide
+ 
+Thank you everyone for the nice suggestions and additional content, other fellows will appreciate them. 
+
+Thanks also to the ones that will comment in future. 
+
+ 
+-------------------------
+Re: survival guide
+ 
+Hey all, 
+
+For anyone struggling with understanding of where SVM formulas come from, I heartily recommend this lecture: https://www.youtube.com/watch?v=_PwhiWxHK8o
+
+Just wanted to share, because it helped me greatly
+
+ 
+-------------------------
+Re: survival guide
+ 
+Fantastic video. This pdf, conveniently named "An idiot's guide to SVMs", also really helped me understand.
+
+http://web.mit.edu/6.034/wwwbob/svm-notes-long-08.pdf
+
+ 
+-------------------------
+Re: survival guide
+ 
+Vapnik explains what the VC dimension is.
+https://youtu.be/STFcvzoxVw4?t=1125
+
+ 
+-------------------------
+Re: survival guide
+ 
+Hey everyone, 
+
+for the general understanding i found the videos from the Stanford Professor Andrew NG really good. The course has around 100 videos from which half of them is about unsupervised learning.
+
+https://www.youtube.com/playlist?list=PLLssT5z_DsK-h9vYZkQkYNWcItqhlRJLN
+
+Cheers
+
+ 
+-------------------------
+Re: survival guide
+ 
+I found a superb explanation of the kernel trick, check it out:
+
+https://www.quora.com/What-is-the-kernel-trick
+ 
